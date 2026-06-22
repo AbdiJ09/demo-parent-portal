@@ -1,88 +1,135 @@
 <template>
-  <aside class="w-64 bg-slate-900 text-slate-300 flex flex-col justify-between fixed top-0 bottom-0 left-0 border-r border-slate-800 z-30">
-    <!-- Top Brand Logo -->
-    <div>
-      <div class="h-20 flex items-center px-6 border-b border-slate-800">
-        <div class="flex items-center space-x-3">
-          <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-teal-500 to-emerald-400 flex items-center justify-center text-white shadow-lg shadow-teal-500/20">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
-              <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
-              <polyline points="9 22 9 12 15 12 15 22" />
-            </svg>
-          </div>
-          <div>
-            <h1 class="text-white font-bold tracking-tight text-lg leading-tight">Parent Portal</h1>
-            <span class="text-[10px] text-teal-400 font-semibold tracking-wider uppercase">Clinical CRM</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Navigation Links -->
-      <nav class="mt-6 px-4 space-y-1">
-        <router-link
-          v-for="item in navItems"
-          :key="item.path"
-          :to="item.path"
-          class="flex items-center space-x-3 px-4 py-3 rounded-xl transition-all duration-200 group text-sm font-medium"
-          :class="[
-            $route.path.startsWith(item.path) 
-              ? 'bg-teal-500/10 text-teal-400 border-l-4 border-teal-500 pl-3 font-semibold' 
-              : 'hover:bg-slate-800/60 hover:text-slate-100'
-          ]"
-        >
-          <component 
-            :is="item.icon" 
-            class="w-5 h-5 transition-colors duration-200" 
-            :class="[
-              $route.path.startsWith(item.path) ? 'text-teal-400' : 'text-slate-400 group-hover:text-slate-200'
-            ]" 
-          />
-          <span>{{ item.name }}</span>
-        </router-link>
-      </nav>
-    </div>
-
-    <!-- User Profile Footer -->
-    <div class="p-4 border-t border-slate-800 bg-slate-950/40">
-      <div class="flex items-center space-x-3">
-        <div class="relative">
-          <img 
-            src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&auto=format&fit=crop&q=80" 
-            alt="User avatar" 
-            class="w-10 h-10 rounded-full object-cover border border-slate-700"
-          />
-          <span class="absolute bottom-0 right-0 w-3 h-3 bg-emerald-500 border-2 border-slate-900 rounded-full"></span>
-        </div>
-        <div class="flex-1 min-w-0">
-          <p class="text-xs font-semibold text-slate-100 truncate">Dr. Aris Setiawan</p>
-          <p class="text-[10px] text-slate-400 truncate">Clinic Administrator</p>
-        </div>
-        <button class="text-slate-500 hover:text-slate-300 transition-colors p-1 rounded-lg hover:bg-slate-800">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
-            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
-            <polyline points="16 17 21 12 16 7" />
-            <line x1="21" x2="9" y1="12" y2="12" />
-          </svg>
-        </button>
+  <aside class="sidebar">
+    <div class="sb-brand">✿ Blüm</div>
+    <div class="sb-clinic">
+      <div class="clinic-logo">B</div>
+      <div class="clinic-meta">
+        <b>Blubridge</b>
+        <span>ABA Therapy Center</span>
       </div>
     </div>
+    <nav class="nav">
+      <div class="nav-label">Menu</div>
+      <router-link
+        v-for="item in navItems"
+        :key="item.to"
+        :to="item.to"
+        :class="{ active: $route.path === item.to }"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" v-html="item.icon"></svg>
+        {{ item.label }}
+        <span v-if="item.badge" class="badge">{{ item.badge }}</span>
+      </router-link>
+    </nav>
+    <div class="sb-foot">Parent Portal · MVP preview<br>v0.2 · Jakarta</div>
   </aside>
 </template>
 
 <script setup>
-import { 
-  Users, 
-  Calendar, 
-  UserCheck, 
-  Receipt, 
-  BarChart3 
-} from '@lucide/vue';
+import { computed } from 'vue';
+import { notifications } from '../data/mockData';
 
-const navItems = [
-  { name: 'Clients', path: '/clients', icon: Users },
-  { name: 'Scheduling', path: '/scheduling', icon: Calendar },
-  { name: 'Staff', path: '/staff', icon: UserCheck },
-  { name: 'Billing', path: '/billing', icon: Receipt },
-  { name: 'Financials', path: '/financial', icon: BarChart3 }
-];
+const unreadCount = computed(() => notifications.filter(n => n.unread).length);
+
+const navItems = computed(() => [
+  { to: '/', label: 'Dashboard', icon: '<path d="M3 12 12 3l9 9"/><path d="M5 10v10h14V10"/>' },
+  { to: '/children', label: 'My Children', icon: '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>' },
+  { to: '/appointments', label: 'Appointments', icon: '<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/>' },
+  { to: '/progress', label: 'Progress', icon: '<path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/>' },
+  { to: '/billing', label: 'Billing', icon: '<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/>' },
+  { to: '/messages', label: 'Messages', icon: '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>', badge: unreadCount.value || null },
+  { to: '/account', label: 'Account', icon: '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>' }
+]);
 </script>
+
+<style scoped>
+.sidebar {
+  background: #332179;
+  color: #D8D2F2;
+  padding: 22px 16px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+.sb-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 19px;
+  color: #fff;
+  padding: 4px 8px 22px;
+  letter-spacing: -0.01em;
+}
+.sb-clinic {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin-bottom: 18px;
+}
+.clinic-logo {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: var(--color-blossom);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  flex: none;
+}
+.clinic-meta { font-size: 12px; line-height: 1.3; }
+.clinic-meta b { color: #fff; font-size: 13px; display: block; font-weight: 600; }
+.clinic-meta span { color: #A99FE0; }
+.nav { display: flex; flex-direction: column; gap: 3px; }
+.nav-label {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(155, 141, 232, 0.6);
+  padding: 14px 12px 6px;
+  font-weight: 700;
+}
+.nav a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 12px;
+  border-radius: 11px;
+  color: #D8D2F2;
+  font-size: 14.5px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.12s, color 0.12s;
+}
+.nav a svg { width: 19px; height: 19px; flex: none; opacity: 0.85; }
+.nav a:hover { background: rgba(255,255,255,0.06); color: #fff; }
+.nav a.active { background: #fff; color: var(--color-evergreen-700); font-weight: 600; }
+.nav a.active svg { opacity: 1; }
+.badge {
+  margin-left: auto;
+  background: var(--color-blossom);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 20px;
+  padding: 1px 7px;
+  min-width: 18px;
+  text-align: center;
+}
+.sb-foot {
+  margin-top: auto;
+  font-size: 11.5px;
+  color: #9B8DE8;
+  padding: 14px 10px 2px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+</style>

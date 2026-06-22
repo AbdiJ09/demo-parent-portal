@@ -1,465 +1,427 @@
-// Mock Data for Parent Portal CRM Demo (Standalone)
+// Mock Data — Parent Portal (Parent-facing)
+// User: Ibu Sari Dewi — parent of Arka (5yo) and Nadia (7yo)
 
-export const clients = [
+export const parent = {
+  name: 'Ibu Sari Dewi',
+  firstName: 'Sari',
+  email: 'sari.dewi@email.com',
+  phone: '+62 812 3456 7890',
+  avatar: 'S',
+  relation: 'Mother',
+  clinic: {
+    name: 'Blubridge',
+    subtitle: 'ABA Therapy Center',
+    logo: 'B'
+  }
+};
+
+export const children = [
   {
-    id: 1,
-    name: "Aiden Carter",
-    avatar: "https://images.unsplash.com/photo-1503919545889-aef636e10ad4?w=150&auto=format&fit=crop&q=80",
-    age: 6,
-    status: "Active",
-    dob: "2020-04-12",
-    gender: "Male",
-    parentName: "Sarah Carter",
-    phone: "(555) 019-2834",
-    email: "sarah.carter@example.com",
-    address: "123 Maple Street, Oakville, ON",
-    demographics: {
-      languages: "English",
-      schoolGrade: "Kindergarten",
-      emergencyContact: "John Carter (Father) - (555) 019-2835"
-    },
-    treatmentPlan: {
-      diagnosis: "Autism Spectrum Disorder (Level 1) & Speech Delay",
-      startDate: "2024-09-15",
-      objectives: "Improve articulation of phonemes /s/ and /z/, increase expressive vocabulary to support 4-5 word phrases, and develop sensory coping strategies during high-stimulus transitions.",
-      frequency: "2x per week (Speech & Occupational Therapy)"
-    },
-    progressReports: [
-      { date: "2026-06-10", notes: "Aiden successfully articulated /s/ sounds in the initial position of words in 8/10 trials. Expressed frustration when transitioning to fine motor tasks, but self-regulated within 3 minutes using deep breathing visual cards." },
-      { date: "2026-05-28", notes: "Excellent engagement today. Maintained joint attention for 15 minutes during the interactive block-building activity. Demonstrated improved turn-taking skills." },
-      { date: "2026-05-14", notes: "Speech assessment showed a 15% increase in expressive vocabulary compared to the baseline test. Pronunciation of plural endings remains a target." }
-    ],
-    sessionHistory: [
-      { date: "2026-06-18", therapist: "Ms. Clara Sterling, SLP", notes: "Focused on /s/ blend articulation. Aiden was highly cooperative. Completed puzzle task with minimal redirection." },
-      { date: "2026-06-15", therapist: "Dr. Marcus Vance, OTR/L", notes: "Sensory integration session. Addressed tactile hypersensitivity using textured putty. Aiden tolerated the medium texture for 8 minutes." },
-      { date: "2026-06-11", therapist: "Ms. Clara Sterling, SLP", notes: "Explored two-step directions. Aiden completed tasks with visual prompts. Excellent progress." }
-    ],
-    assessments: [
-      { date: "2026-03-15", type: "Standardized Articulation Assessment (GFTA-3)", result: "Score: 78 (Mild-to-moderate speech sound delay. Focus recommended on late-developing sounds.)" },
-      { date: "2025-11-10", type: "Sensory Profile 2", result: "Aiden exhibits sensory-seeking behaviors in auditory environments and sensory-avoidant behaviors for fine tactile inputs." }
-    ],
-    goals: [
-      { id: "g1", text: "Articulate /s/ and /z/ blends in sentences with 80% accuracy.", progress: 75 },
-      { id: "g2", text: "Initiate peer play using verbal cues in 3 out of 5 opportunities.", progress: 50 },
-      { id: "g3", text: "Tolerate transitions between therapy activities with less than 1 minute of dysregulation.", progress: 90 }
-    ],
-    sensitiveData: {
-      bankName: "Global Wealth Bank",
-      accountNumber: "•••• •••• •••• 9876",
-      routingNumber: "••••••321",
-      billingMethod: "Direct ACH Auto-Pay",
-      ssn: "•••-••-4567"
-    }
-  },
-  {
-    id: 2,
-    name: "Chloe Rodriguez",
-    avatar: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=150&auto=format&fit=crop&q=80",
-    age: 8,
-    status: "Active",
-    dob: "2018-08-22",
-    gender: "Female",
-    parentName: "Elena Rodriguez",
-    phone: "(555) 014-9988",
-    email: "elena.rod@example.com",
-    address: "789 Pine Avenue, Richmond Hill, ON",
-    demographics: {
-      languages: "English, Spanish",
-      schoolGrade: "2nd Grade",
-      emergencyContact: "Roberto Rodriguez (Father) - (555) 014-9989"
-    },
-    treatmentPlan: {
-      diagnosis: "Developmental Coordination Disorder (DCD)",
-      startDate: "2025-01-10",
-      objectives: "Improve fine motor precision for writing and cutting, strengthen core musculature for postural control, and enhance bilateral coordination for jumping and throwing.",
-      frequency: "1x per week (Occupational Therapy)"
-    },
-    progressReports: [
-      { date: "2026-06-12", notes: "Chloe demonstrated a mature tripod grasp today with minor verbal cues. Wrote 4 complete sentences legibly. Scissors cutting accuracy improved to within 0.25 inches of the template line." },
-      { date: "2026-06-03", notes: "Postural endurance during writing is improving. Maintained upright posture for 12 minutes before showing signs of fatigue." }
-    ],
-    sessionHistory: [
-      { date: "2026-06-17", therapist: "Dr. Marcus Vance, OTR/L", notes: "Fine motor circuit: bead threading, scissor cutting, and handwriting practice. Chloe was enthusiastic and showed excellent pencil control." },
-      { date: "2026-06-10", therapist: "Dr. Marcus Vance, OTR/L", notes: "Gross motor coordination: balance beam and ball throwing. Focus on core stability. Core fatigue was observed after 15 minutes." }
-    ],
-    assessments: [
-      { date: "2026-01-08", type: "BOT-2 (Bruininks-Oseretsky Test of Motor Proficiency)", result: "Fine Manual Control standard score: 38 (Below Average). Bilateral coordination standard score: 42 (Average)." }
-    ],
-    goals: [
-      { id: "g4", text: "Maintain a functional tripod pencil grasp for 10 continuous minutes of handwriting.", progress: 80 },
-      { id: "g5", text: "Cut complex shapes (stars, circles) within 1/8 inch of the boundary line.", progress: 65 },
-      { id: "g6", text: "Independently tie shoelaces using the double-loop method.", progress: 30 }
-    ],
-    sensitiveData: {
-      bankName: "TD Canada Trust",
-      accountNumber: "•••• •••• •••• 1245",
-      routingNumber: "••••••004",
-      billingMethod: "Visa Debit on File",
-      ssn: "•••-••-1122"
-    }
-  },
-  {
-    id: 3,
-    name: "Ethan Chen",
-    avatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&auto=format&fit=crop&q=80",
+    id: 'arka',
+    name: 'Arka',
     age: 5,
-    status: "Active",
-    dob: "2021-02-05",
-    gender: "Male",
-    parentName: "Wei Chen",
-    phone: "(555) 012-3456",
-    email: "wei.chen@example.com",
-    address: "45 Broadview Ave, Toronto, ON",
-    demographics: {
-      languages: "English, Mandarin",
-      schoolGrade: "Pre-K",
-      emergencyContact: "Lina Chen (Mother) - (555) 012-3457"
+    avatar: 'A',
+    avatarClass: 'av-purple',
+    gender: 'Male',
+    dob: '2021-03-15',
+    program: 'Early Intervention ABA',
+    startDate: '12 Jan 2026',
+    sessionsPerWeek: 3,
+    leadTherapist: 'Pak Reza',
+    condition: 'client', // 'prospect' | 'client'
+    sessionCredits: 2,
+    rescheduleCredits: 4,
+    checkedIn: false,
+    sessionDone: false,
+    
+    // Detailed Profile (General, Medical, Parent Info similar to blubridge-vue & parent-portal-prototype)
+    placeOfBirth: 'Jakarta',
+    religion: 'Islam',
+    address: 'Jl. Kemang Raya No. 42, Jakarta Selatan',
+    email: 'sari.dewi@email.com',
+    phone: '+62 812 3456 7890',
+    education: 'Kindergarten B',
+    diagnosis: 'Autism Spectrum Disorder (ASD)',
+    
+    medicalInfo: {
+      gestationalAge: '38 weeks',
+      birthWeight: '3.1 kg',
+      birthLength: '49 cm',
+      deliveryType: 'Normal delivery',
+      neonatalHistory: 'No immediate complications, jaundice cleared within 1 week.',
+      medicalHistory: 'Mild seasonal allergies, no history of seizures or hospitalizations.',
+      therapyHistory: 'Referred by pediatrician. Previous speech therapy at early intervention clinic for 6 months.'
     },
-    treatmentPlan: {
-      diagnosis: "Speech Sound Disorder (Phonological Delay)",
-      startDate: "2025-03-01",
-      objectives: "Eliminate phonological processes of fronting (e.g. key -> tea) and stopping of fricatives, improve auditory discrimination, and increase speech intelligibility to unfamiliar listeners.",
-      frequency: "2x per week (Speech Therapy)"
+    
+    parentInfo: {
+      fatherName: 'Bapak Budi Santoso',
+      fatherPhone: '+62 811 9876 543',
+      fatherOccupation: 'Software Engineer',
+      motherName: 'Ibu Sari Dewi',
+      motherPhone: '+62 812 3456 7890',
+      motherOccupation: 'Marketing Manager'
     },
-    progressReports: [
-      { date: "2026-06-11", notes: "Ethan successfully discriminated /k/ vs /t/ in 9/10 listening exercises. Produced initial /k/ in words with 70% accuracy." },
-      { date: "2026-06-04", notes: "Very playful session today. Intelligibility was high during structured play. Fronting persists in rapid conversation." }
+
+    // Expanded Targets List
+    targets: [
+      {
+        id: 't-arka-01',
+        title: 'Transitions from preferred to non-preferred activity',
+        curriculum: 'Communication & Language',
+        method: 'Cold Probe',
+        status: 'In acquisition',
+        goal: 'Reduce reliance on adult prompting across daily activities.',
+        successMetric: '100% independent completion across 3 trials per session, 3 sessions',
+        clinicalDescription: 'Skill selected based on social validity and caregiver-prioritized outcomes within the communication domain.',
+        simplifiedDescription: 'This skill helps Arka change tasks easily without feeling frustrated or having tantrums.'
+      },
+      {
+        id: 't-arka-02',
+        title: 'Tolerates transition between therapy rooms',
+        curriculum: 'Motor Skills',
+        method: 'Duration',
+        status: 'Mastered',
+        goal: 'Expand behavioral tolerance to classroom setting transitions.',
+        successMetric: 'Transition within 2 minutes without maladaptive behaviors for 5 consecutive sessions',
+        clinicalDescription: 'Target addresses transition timing in motor skills with planned systematic prompt fading.',
+        simplifiedDescription: 'Helps Arka feel more confident and regulated when moving to new study spots.'
+      },
+      {
+        id: 't-arka-03',
+        title: 'Requests preferred toy using 2-word vocalization',
+        curriculum: 'Play Skills',
+        method: 'Frequency',
+        status: 'In acquisition',
+        goal: 'Increase functional communication to reduce frustration-driven tantrums.',
+        successMetric: '15 independent requests across 3 consecutive sessions',
+        clinicalDescription: 'Programming targets manding skill acquisition, focusing on vocally requests.',
+        simplifiedDescription: 'Encourages Arka to speak out and ask for his toys using words instead of gestures.'
+      },
+      {
+        id: 't-arka-04',
+        title: 'Maintains joint-attention for 5 minutes',
+        curriculum: 'Self-Regulation',
+        method: 'Latency',
+        status: 'Pending',
+        goal: 'Develop baseline attending for instruction and collaborative play.',
+        successMetric: 'Latency under 10 seconds to respond to name and maintain attention for 5 minutes',
+        clinicalDescription: 'Baseline attention checks across multiple settings.',
+        simplifiedDescription: 'Helps Arka look at and stay focused on a shared game or picture book with the therapist.'
+      }
     ],
-    sessionHistory: [
-      { date: "2026-06-16", therapist: "Ms. Clara Sterling, SLP", notes: "Minimal pairs activity (key/tea, cap/tap). Ethan showed high interest and solid discrimination skills." },
-      { date: "2026-06-09", therapist: "Ms. Clara Sterling, SLP", notes: "Focused on velar sounds in play. Aiden was distracted by toy vehicles but participated when incorporated." }
+
+    // Expanded Therapy Sessions List
+    sessions: [
+      {
+        id: 's-arka-38',
+        displayId: '#38',
+        name: 'Early Intervention ABA - Session #38',
+        status: 'Completed',
+        scheduledFor: 'Sat 14 Jun 2026',
+        duration: '2 hours',
+        therapist: 'Pak Reza',
+        recordedAtDate: '14 Jun 2026',
+        recordedAtRange: '15:00 - 17:00',
+        targetCount: 3,
+        targets: [
+          { title: 'Transitions from preferred to non-preferred activity', curriculum: 'Communication', status: 'In acquisition', accuracy: 76 },
+          { title: 'Tolerates transition between therapy rooms', curriculum: 'Motor Skills', status: 'Mastered', accuracy: 100 },
+          { title: 'Requests preferred toy using 2-word vocalization', curriculum: 'Play Skills', status: 'In acquisition', accuracy: 65 }
+        ]
+      },
+      {
+        id: 's-arka-37',
+        displayId: '#37',
+        name: 'Early Intervention ABA - Session #37',
+        status: 'Completed',
+        scheduledFor: 'Tue 10 Jun 2026',
+        duration: '2 hours',
+        therapist: 'Pak Reza',
+        recordedAtDate: '10 Jun 2026',
+        recordedAtRange: '15:00 - 17:00',
+        targetCount: 3,
+        targets: [
+          { title: 'Transitions from preferred to non-preferred activity', curriculum: 'Communication', status: 'In acquisition', accuracy: 71 },
+          { title: 'Tolerates transition between therapy rooms', curriculum: 'Motor Skills', status: 'Mastered', accuracy: 100 },
+          { title: 'Requests preferred toy using 2-word vocalization', curriculum: 'Play Skills', status: 'In acquisition', accuracy: 50 }
+        ]
+      }
     ],
-    assessments: [
-      { date: "2026-02-20", type: "Goldman-Fristoe Test of Articulation", result: "Intelligibility score: 65% in conversational speech. Prominent velar fronting." }
+
+    // Clinical Reports
+    reports: [
+      {
+        id: 'r-arka-01',
+        displayId: 'REP-2026-06',
+        name: 'ABA Progress Evaluation Report - June',
+        status: 'Published',
+        dateStart: '01 Jun 2026',
+        dateEnd: '14 Jun 2026',
+        by: 'Ibu Fina (BCBA)',
+        narratives: [
+          'This report summarizes Arka\'s progress between June 1 and June 14, 2026. Data was collected across scheduled early intervention sessions using a mix of data collection methods tailored to each target\'s skill domain.',
+          'Overall, Arka has shown steady engagement during sessions, with therapists noting improved attending behavior and a reduction in the duration of tantrums during transitions. Caregiver reports from home settings are consistent with clinic-based observations.',
+          'The clinical team recommends continuing the current treatment intensity of 3 sessions per week, with a focus on generalizing communication targets at home.'
+        ],
+        targetIds: ['t-arka-01', 't-arka-02', 't-arka-03']
+      }
     ],
+
     goals: [
-      { id: "g7", text: "Produce velar consonants /k/ and /g/ in single words with 85% accuracy.", progress: 70 },
-      { id: "g8", text: "Increase speech intelligibility to 80% in unstructured conversational play.", progress: 60 }
+      { name: 'Communication', mastered: 3, total: 5, progress: 60 },
+      { name: 'Social play', mastered: 1, total: 4, progress: 25 },
+      { name: 'Self-help & daily living', mastered: 2, total: 3, progress: 66 },
+      { name: 'Behaviour regulation', mastered: 0, total: 2, progress: 10 }
     ],
-    sensitiveData: {
-      bankName: "RBC Royal Bank",
-      accountNumber: "•••• •••• •••• 8841",
-      routingNumber: "••••••003",
-      billingMethod: "Mastercard Auto-Pay",
-      ssn: "•••-••-8877"
-    }
+    progressSummary: {
+      totalTargets: 12,
+      mastered: 6,
+      emerging: 3,
+      notStarted: 3,
+      onTrackPercent: 72
+    },
+    careTeam: [
+      { name: 'Pak Reza', role: 'Lead therapist (RBT)', avatar: 'R', color: 'av-blossom', status: 'Active' },
+      { name: 'Mbak Dina', role: 'Client coordinator', avatar: 'D', color: 'av-purple', status: null },
+      { name: 'Ibu Fina', role: 'Supervising BCBA', avatar: 'F', color: 'av-amber', status: null }
+    ],
+    recentHistory: [
+      { type: 'RPT', title: 'Session report #38', date: '14 Jun 2026', by: 'Pak Reza', status: 'Completed' },
+      { type: 'RPT', title: 'Session report #37', date: '10 Jun 2026', by: 'Pak Reza', status: 'Completed' },
+      { type: 'ASM', title: 'Quarterly assessment', date: '01 Jun 2026', by: 'Ibu Fina (BCBA)', status: 'Completed' }
+    ]
   },
   {
-    id: 4,
-    name: "Lily Thompson",
-    avatar: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=150&auto=format&fit=crop&q=80",
-    age: 9,
-    status: "Inactive",
-    dob: "2017-05-18",
-    gender: "Female",
-    parentName: "David Thompson",
-    phone: "(555) 018-7711",
-    email: "david.t@example.com",
-    address: "12 Birch Boulevard, Markham, ON",
-    demographics: {
-      languages: "English",
-      schoolGrade: "3rd Grade",
-      emergencyContact: "Susan Thompson (Mother) - (555) 018-7712"
-    },
-    treatmentPlan: {
-      diagnosis: "Social Communication Disorder",
-      startDate: "2024-01-15",
-      objectives: "Develop conversational turn-taking, recognize and interpret non-verbal emotional cues, and practice conflict resolution strategies in social play.",
-      frequency: "Paused (Graduated in April 2026)"
-    },
-    progressReports: [
-      { date: "2026-04-20", notes: "Final review. Lily met all core social targets. She successfully engaged in cooperative board games, took perspective shifts, and self-advocated." },
-      { date: "2026-03-15", notes: "Lily showed excellent comprehension of sarcasm and tone of voice during roleplay exercises. Highly interactive." }
-    ],
-    sessionHistory: [
-      { date: "2026-04-18", therapist: "Ms. Clara Sterling, SLP", notes: "Graduation session. Reviewed social interaction strategies. Lily expressed pride in her accomplishments." },
-      { date: "2026-04-11", therapist: "Ms. Clara Sterling, SLP", notes: "Group peer play simulation. Lily led the group project structure with high empathy and clear communication." }
-    ],
-    assessments: [
-      { date: "2026-04-15", type: "Social Language Development Test", result: "Scores in 85th percentile (Normal range). Met all clinical graduation requirements." }
-    ],
-    goals: [
-      { id: "g9", text: "Maintain a conversation on a peer's topic of interest for 4+ turns.", progress: 100 },
-      { id: "g10", text: "Correctly identify facial expressions and emotional tone in video clips with 90% accuracy.", progress: 100 }
-    ],
-    sensitiveData: {
-      bankName: "CIBC Bank",
-      accountNumber: "•••• •••• •••• 9012",
-      routingNumber: "••••••010",
-      billingMethod: "Manual Invoice Billing",
-      ssn: "•••-••-5566"
-    }
-  },
-  {
-    id: 5,
-    name: "Liam O'Connor",
-    avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&auto=format&fit=crop&q=80",
+    id: 'nadia',
+    name: 'Nadia',
     age: 7,
-    status: "Active",
-    dob: "2019-11-30",
-    gender: "Male",
-    parentName: "Fiona O'Connor",
-    phone: "(555) 016-3344",
-    email: "fiona.oc@example.com",
-    address: "34 High Park Ave, Toronto, ON",
-    demographics: {
-      languages: "English, Irish",
-      schoolGrade: "1st Grade",
-      emergencyContact: "Sean O'Connor (Father) - (555) 016-3345"
+    avatar: 'N',
+    avatarClass: 'av-blossom',
+    gender: 'Female',
+    dob: '2019-07-22',
+    program: 'Social Skills Group',
+    startDate: '15 Mar 2026',
+    sessionsPerWeek: 2,
+    leadTherapist: 'Mbak Dina',
+    condition: 'client',
+    sessionCredits: 11,
+    rescheduleCredits: 6,
+    checkedIn: false,
+    sessionDone: false,
+    
+    // Detailed Profile (General, Medical, Parent Info similar to blubridge-vue & parent-portal-prototype)
+    placeOfBirth: 'Bandung',
+    religion: 'Islam',
+    address: 'Jl. Kemang Raya No. 42, Jakarta Selatan',
+    email: 'sari.dewi@email.com',
+    phone: '+62 812 3456 7890',
+    education: 'Elementary School Grade 2',
+    diagnosis: 'Social Communication Disorder',
+    
+    medicalInfo: {
+      gestationalAge: '39 weeks',
+      birthWeight: '3.3 kg',
+      birthLength: '50 cm',
+      deliveryType: 'Normal delivery',
+      neonatalHistory: 'Healthy at birth, no significant neonatal complications.',
+      medicalHistory: 'No specific medical concerns or allergies.',
+      therapyHistory: 'Referred by school therapist due to struggles with peer integration.'
     },
-    treatmentPlan: {
-      diagnosis: "Sensory Processing Sensitivity & Dyspraxia",
-      startDate: "2025-06-15",
-      objectives: "Improve vestibular and proprioceptive integration, develop motor planning for playground navigation, and reduce hyper-reactivity to sudden auditory stimulus.",
-      frequency: "1x per week (Occupational Therapy)"
+    
+    parentInfo: {
+      fatherName: 'Bapak Budi Santoso',
+      fatherPhone: '+62 811 9876 543',
+      fatherOccupation: 'Software Engineer',
+      motherName: 'Ibu Sari Dewi',
+      motherPhone: '+62 812 3456 7890',
+      motherOccupation: 'Marketing Manager'
     },
-    progressReports: [
-      { date: "2026-06-15", notes: "Liam navigated a 4-step gross motor obstacle course with only minor balancing support. Wore sound-dampening headphones during auditory tolerance training." },
-      { date: "2026-06-01", notes: "Liam completed the swing swinging protocol. Exhibited normal post-rotary nystagmus and reported feeling regulated." }
+
+    // Expanded Targets List
+    targets: [
+      {
+        id: 't-nadia-01',
+        title: 'Initiates a conversation with a peer',
+        curriculum: 'Social Skills',
+        method: 'Frequency',
+        status: 'In acquisition',
+        goal: 'Improve natural initiating of social peer contacts.',
+        successMetric: '5 independent social initiations per 90-minute group session across 4 consecutive sessions',
+        clinicalDescription: 'Target matches peer-play skills, tracking rate of independent initiations.',
+        simplifiedDescription: 'Encourages Nadia to say hello and start conversations with new classmates on her own.'
+      },
+      {
+        id: 't-nadia-02',
+        title: 'Tolerates losing a board game',
+        curriculum: 'Self-Regulation',
+        method: 'Cold Probe',
+        status: 'Mastered',
+        goal: 'Reduce emotional dysregulation when facing negative game outcomes.',
+        successMetric: 'Zero maladaptive responses upon game completion for 3 consecutive opportunities',
+        clinicalDescription: 'Cold probe tracking during small group game conditions.',
+        simplifiedDescription: 'Helps Nadia stay calm, smile, and say "good game" even when she doesn\'t win.'
+      }
     ],
-    sessionHistory: [
-      { date: "2026-06-15", therapist: "Dr. Marcus Vance, OTR/L", notes: "Proprioceptive work: weighted compression vest trial and wall pushes. Liam liked the vest and concentrated longer on puzzle cards." },
-      { date: "2026-06-08", therapist: "Dr. Marcus Vance, OTR/L", notes: "Climbing wall motor planning session. Liam planned foot placement with physical guidance. Shows positive attitude." }
+
+    // Expanded Sessions List
+    sessions: [
+      {
+        id: 's-nadia-12',
+        displayId: '#12',
+        name: 'Social Skills Group - Session #12',
+        status: 'Completed',
+        scheduledFor: 'Fri 13 Jun 2026',
+        duration: '1.5 hours',
+        therapist: 'Mbak Dina',
+        recordedAtDate: '13 Jun 2026',
+        recordedAtRange: '10:00 - 11:30',
+        targetCount: 2,
+        targets: [
+          { title: 'Initiates a conversation with a peer', curriculum: 'Social Skills', status: 'In acquisition', accuracy: 60 },
+          { title: 'Tolerates losing a board game', curriculum: 'Self-Regulation', status: 'Mastered', accuracy: 100 }
+        ]
+      }
     ],
-    assessments: [
-      { date: "2025-06-02", type: "Sensory Integration and Praxis Tests (SIPT)", result: "Significant deficit in motor planning (dyspraxia) and bilateral integration." }
+
+    // Reports
+    reports: [
+      {
+        id: 'r-nadia-01',
+        displayId: 'REP-2026-06',
+        name: 'ABA Progress Evaluation Report - June',
+        status: 'Published',
+        dateStart: '01 Jun 2026',
+        dateEnd: '13 Jun 2026',
+        by: 'Ibu Fina (BCBA)',
+        narratives: [
+          'This report summarizes Nadia\'s progress between June 1 and June 13, 2026. Data was collected across social skill group sessions.',
+          'Nadia is showing excellent progress tolerating game losses, regularly demonstrating positive regulation patterns. Initiating vocalizations remains an ongoing target.',
+          'Clinical recommendation is to continue existing social skill modules with emphasis on conversational turn-taking.'
+        ],
+        targetIds: ['t-nadia-01', 't-nadia-02']
+      }
     ],
+
     goals: [
-      { id: "g11", text: "Successfully cross a 10-foot balance beam with no more than 1 slip.", progress: 50 },
-      { id: "g12", text: "Follow a 3-step motor navigation sequence without verbal prompts.", progress: 40 },
-      { id: "g13", text: "Tolerate lunchroom sound levels for 15 minutes using sensory tools.", progress: 80 }
+      { name: 'Peer interaction', mastered: 2, total: 4, progress: 50 },
+      { name: 'Emotional regulation', mastered: 1, total: 3, progress: 33 },
+      { name: 'Turn-taking', mastered: 3, total: 4, progress: 75 }
     ],
-    sensitiveData: {
-      bankName: "Scotiabank",
-      accountNumber: "•••• •••• •••• 5592",
-      routingNumber: "••••••002",
-      billingMethod: "Direct ACH Auto-Pay",
-      ssn: "•••-••-9933"
-    }
+    progressSummary: {
+      totalTargets: 11,
+      mastered: 6,
+      emerging: 3,
+      notStarted: 2,
+      onTrackPercent: 65
+    },
+    careTeam: [
+      { name: 'Mbak Dina', role: 'Lead therapist (RBT)', avatar: 'D', color: 'av-purple', status: 'Active' },
+      { name: 'Ibu Fina', role: 'Supervising BCBA', avatar: 'F', color: 'av-amber', status: null }
+    ],
+    recentHistory: [
+      { type: 'RPT', title: 'Session report #12', date: '13 Jun 2026', by: 'Mbak Dina', status: 'Completed' },
+      { type: 'RPT', title: 'Session report #11', date: '09 Jun 2026', by: 'Mbak Dina', status: 'Completed' }
+    ]
   }
 ];
 
-export const schedulingEvents = [
-  // Confirmed, Pending, Cancelled
-  { id: 101, clientId: 1, clientName: "Aiden Carter", therapistName: "Ms. Clara Sterling", time: "2026-06-22T09:00:00", duration: 60, status: "Confirmed", type: "Speech Therapy" },
-  { id: 102, clientId: 1, clientName: "Aiden Carter", therapistName: "Dr. Marcus Vance", time: "2026-06-24T10:30:00", duration: 60, status: "Confirmed", type: "Occupational Therapy" },
-  { id: 103, clientId: 2, clientName: "Chloe Rodriguez", therapistName: "Dr. Marcus Vance", time: "2026-06-22T13:00:00", duration: 60, status: "Confirmed", type: "Occupational Therapy" },
-  { id: 104, clientId: 3, clientName: "Ethan Chen", therapistName: "Ms. Clara Sterling", time: "2026-06-23T11:00:00", duration: 60, status: "Pending", type: "Speech Therapy" },
-  { id: 105, clientId: 5, clientName: "Liam O'Connor", therapistName: "Dr. Marcus Vance", time: "2026-06-23T14:30:00", duration: 60, status: "Confirmed", type: "Occupational Therapy" },
-  { id: 106, clientId: 3, clientName: "Ethan Chen", therapistName: "Ms. Clara Sterling", time: "2026-06-25T09:00:00", duration: 60, status: "Confirmed", type: "Speech Therapy" },
-  { id: 107, clientId: 2, clientName: "Chloe Rodriguez", therapistName: "Dr. Marcus Vance", time: "2026-06-25T15:00:00", duration: 60, status: "Cancelled", type: "Occupational Therapy", cancelReason: "Client ill" },
-  { id: 108, clientId: 1, clientName: "Aiden Carter", therapistName: "Ms. Clara Sterling", time: "2026-06-29T09:00:00", duration: 60, status: "Confirmed", type: "Speech Therapy" },
-  { id: 109, clientId: 5, clientName: "Liam O'Connor", therapistName: "Dr. Marcus Vance", time: "2026-06-29T14:30:00", duration: 60, status: "Pending", type: "Occupational Therapy" },
-  { id: 110, clientId: 3, clientName: "Ethan Chen", therapistName: "Ms. Clara Sterling", time: "2026-06-30T11:00:00", duration: 60, status: "Confirmed", type: "Speech Therapy" },
-  { id: 111, clientId: 2, clientName: "Chloe Rodriguez", therapistName: "Dr. Marcus Vance", time: "2026-06-18T10:00:00", duration: 60, status: "Confirmed", type: "Occupational Therapy" },
-  { id: 112, clientId: 1, clientName: "Aiden Carter", therapistName: "Ms. Clara Sterling", time: "2026-06-18T15:30:00", duration: 60, status: "Confirmed", type: "Speech Therapy" }
-];
+export const appointments = {
+  upcoming: [
+    { id: 1, wd: 'Thu', d: '19', month: 'Jun', time: '15:00–17:00', therapist: 'Pak Reza', child: 'Arka', status: 'confirmed', location: 'in-center' },
+    { id: 2, wd: 'Mon', d: '22', month: 'Jun', time: '15:00–17:00', therapist: 'Pak Reza', child: 'Arka', status: 'confirmed', location: 'in-center' },
+    { id: 3, wd: 'Thu', d: '25', month: 'Jun', time: '15:00–17:00', therapist: 'Pak Reza', child: 'Arka', status: 'confirmed', location: 'in-center' },
+    { id: 4, wd: 'Tue', d: '20', month: 'Jun', time: '10:00–11:30', therapist: 'Mbak Dina', child: 'Nadia', status: 'confirmed', location: 'in-center' },
+    { id: 5, wd: 'Fri', d: '23', month: 'Jun', time: '10:00–11:30', therapist: 'Mbak Dina', child: 'Nadia', status: 'pending', location: 'in-center' }
+  ],
+  past: [
+    { id: 101, wd: 'Sat', d: '14', month: 'Jun', time: '15:00', therapist: 'Pak Reza', child: 'Arka', status: 'completed', session: '#38', hasReport: true },
+    { id: 102, wd: 'Tue', d: '10', month: 'Jun', time: '15:00', therapist: 'Pak Reza', child: 'Arka', status: 'completed', session: '#37', hasReport: true },
+    { id: 103, wd: 'Sat', d: '07', month: 'Jun', time: '15:00', therapist: 'Pak Reza', child: 'Arka', status: 'completed', session: null, note: 'Rescheduled from 06 Jun' },
+    { id: 104, wd: 'Fri', d: '13', month: 'Jun', time: '10:00', therapist: 'Mbak Dina', child: 'Nadia', status: 'completed', session: '#12', hasReport: true }
+  ],
+  requests: []
+};
 
 export const availableSlots = [
-  { id: 201, day: "Tuesday (Jun 23)", time: "09:30 AM - 10:30 AM", room: "Sensory Room B" },
-  { id: 202, day: "Wednesday (Jun 24)", time: "01:00 PM - 02:00 PM", room: "Speech Suite A" },
-  { id: 203, day: "Friday (Jun 26)", time: "10:00 AM - 11:00 AM", room: "Gross Motor Gym" },
-  { id: 204, day: "Friday (Jun 26)", time: "03:30 PM - 04:30 PM", room: "Speech Suite B" }
+  { label: 'Mon 22 · 09:00', day: 'Mon 22', time: '09:00' },
+  { label: 'Mon 22 · 13:00', day: 'Mon 22', time: '13:00' },
+  { label: 'Tue 23 · 15:00', day: 'Tue 23', time: '15:00' },
+  { label: 'Wed 24 · 10:00', day: 'Wed 24', time: '10:00' },
+  { label: 'Thu 25 · 09:00', day: 'Thu 25', time: '09:00' },
+  { label: 'Fri 26 · 13:00', day: 'Fri 26', time: '13:00' }
 ];
 
-export const staff = [
-  {
-    id: 1,
-    name: "Ms. Clara Sterling, SLP",
-    role: "Lead Speech-Language Pathologist",
-    avatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&auto=format&fit=crop&q=80",
-    specialty: "Pediatric Speech Sound Disorders & Social Communication",
-    status: "Available",
-    assignedClients: ["Aiden Carter", "Ethan Chen", "Lily Thompson"],
-    weeklySchedule: "Mon–Fri, 08:30 – 16:30",
-    billableHours: 118,
-    nonBillableHours: 24,
-    timeOffRequests: [
-      { id: "to1", dateRange: "Jul 03, 2026 - Jul 05, 2026", reason: "Professional Development Seminar", status: "Approved" },
-      { id: "to2", dateRange: "Aug 17, 2026 - Aug 21, 2026", reason: "Annual Family Vacation", status: "Pending" }
-    ]
-  },
-  {
-    id: 2,
-    name: "Dr. Marcus Vance, OTR/L",
-    role: "Doctor of Occupational Therapy",
-    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
-    specialty: "Sensory Integration, Praxis & Fine Motor Rehabilitation",
-    status: "Available",
-    assignedClients: ["Aiden Carter", "Chloe Rodriguez", "Liam O'Connor"],
-    weeklySchedule: "Mon–Thu, 09:00 – 17:00",
-    billableHours: 96,
-    nonBillableHours: 18,
-    timeOffRequests: [
-      { id: "to3", dateRange: "Jun 26, 2026", reason: "Dental Appointment (PM Only)", status: "Approved" }
-    ]
-  },
-  {
-    id: 3,
-    name: "Mr. Jeffrey Barnes, BCBA",
-    role: "Board Certified Behavior Analyst",
-    avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80",
-    specialty: "Applied Behavior Analysis & Positive Behavior Support",
-    status: "Available",
-    assignedClients: ["Aiden Carter"],
-    weeklySchedule: "Tue–Sat, 10:00 – 18:00",
-    billableHours: 88,
-    nonBillableHours: 32,
-    timeOffRequests: []
-  },
-  {
-    id: 4,
-    name: "Ms. Sarah Jenkins, PT, DPT",
-    role: "Doctor of Physical Therapy",
-    avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
-    specialty: "Pediatric Orthopedics & Gross Motor Development",
-    status: "On Leave",
-    assignedClients: ["Chloe Rodriguez", "Liam O'Connor"],
-    weeklySchedule: "Mon–Fri, 09:00 – 17:00",
-    billableHours: 64,
-    nonBillableHours: 12,
-    timeOffRequests: [
-      { id: "to4", dateRange: "Jun 15, 2026 - Jun 22, 2026", reason: "Medical Leave", status: "Approved" }
-    ]
-  }
-];
-
-export const invoices = [
-  {
-    id: "INV-2026-001",
-    clientName: "Aiden Carter",
-    date: "2026-06-15",
-    service: "Speech & Occupational Therapy (6 Sessional Units)",
-    amount: 720.00,
-    status: "Paid",
-    insurance: {
-      provider: "Blue Cross Shield",
-      policyNum: "BCX-8827-01",
-      coveragePercent: 80,
-      copay: 30.00
-    },
-    items: [
-      { desc: "Speech Articulation Therapy - Unit 92507 (3x)", rate: 120.00, total: 360.00 },
-      { desc: "Occupational Sensory Therapy - Unit 97530 (3x)", rate: 120.00, total: 360.00 }
-    ]
-  },
-  {
-    id: "INV-2026-002",
-    clientName: "Chloe Rodriguez",
-    date: "2026-06-12",
-    service: "Occupational Therapy (4 Sessional Units)",
-    amount: 480.00,
-    status: "Paid",
-    insurance: {
-      provider: "SunLife Financial",
-      policyNum: "SL-99120-C",
-      coveragePercent: 75,
-      copay: 40.00
-    },
-    items: [
-      { desc: "Occupational Motor Planning - Unit 97530 (4x)", rate: 120.00, total: 480.00 }
-    ]
-  },
-  {
-    id: "INV-2026-003",
-    clientName: "Ethan Chen",
-    date: "2026-06-10",
-    service: "Speech Pathology Intake & Diagnostic Assessment",
-    amount: 350.00,
-    status: "Paid",
-    insurance: {
-      provider: "Manulife Health",
-      policyNum: "MNL-00318-P",
-      coveragePercent: 100,
-      copay: 0.00
-    },
-    items: [
-      { desc: "Speech Pathology Comprehensive Assessment - Unit 92523", rate: 350.00, total: 350.00 }
-    ]
-  },
-  {
-    id: "INV-2026-004",
-    clientName: "Liam O'Connor",
-    date: "2026-06-08",
-    service: "Occupational Therapy (2 Sessional Units)",
-    amount: 240.00,
-    status: "Unpaid",
-    insurance: {
-      provider: "Aetna Pediatric",
-      policyNum: "AET-7712-09",
-      coveragePercent: 80,
-      copay: 20.00
-    },
-    items: [
-      { desc: "Occupational Sensory Therapy - Unit 97530 (2x)", rate: 120.00, total: 240.00 }
-    ]
-  },
-  {
-    id: "INV-2026-005",
-    clientName: "Aiden Carter",
-    date: "2026-06-01",
-    service: "Speech & Occupational Therapy (8 Sessional Units)",
-    amount: 960.00,
-    status: "Paid",
-    insurance: {
-      provider: "Blue Cross Shield",
-      policyNum: "BCX-8827-01",
-      coveragePercent: 80,
-      copay: 30.00
-    },
-    items: [
-      { desc: "Speech Articulation Therapy - Unit 92507 (4x)", rate: 120.00, total: 480.00 },
-      { desc: "Occupational Sensory Therapy - Unit 97530 (4x)", rate: 120.00, total: 480.00 }
-    ]
-  },
-  {
-    id: "INV-2026-006",
-    clientName: "Chloe Rodriguez",
-    date: "2026-05-25",
-    service: "Occupational Therapy (6 Sessional Units)",
-    amount: 720.00,
-    status: "Overdue",
-    insurance: {
-      provider: "SunLife Financial",
-      policyNum: "SL-99120-C",
-      coveragePercent: 75,
-      copay: 40.00
-    },
-    items: [
-      { desc: "Occupational Motor Planning - Unit 97530 (6x)", rate: 120.00, total: 720.00 }
-    ]
-  }
-];
-
-export const clientPaymentHistory = [
-  { clientName: "Aiden Carter", method: "ACH Auto-Pay (GWB ••••9876)", lastPaidAmount: 720.00, lastPaidDate: "2026-06-15", status: "Active Card/ACH" },
-  { clientName: "Chloe Rodriguez", method: "Visa Debit (•••• 1245)", lastPaidAmount: 480.00, lastPaidDate: "2026-06-12", status: "Active Card/ACH" },
-  { clientName: "Ethan Chen", method: "Mastercard (•••• 8841)", lastPaidAmount: 350.00, lastPaidDate: "2026-06-10", status: "Active Card/ACH" },
-  { clientName: "Lily Thompson", method: "Manual Bank Draft", lastPaidAmount: 450.00, lastPaidDate: "2026-04-18", status: "No Auto-pay" },
-  { clientName: "Liam O'Connor", method: "ACH Auto-Pay (SCO ••••5592)", lastPaidAmount: 480.00, lastPaidDate: "2026-05-28", status: "Active Card/ACH" }
-];
-
-export const financialSummaries = {
-  monthly: {
-    revenue: 4350.00,
-    revenueTarget: 5000.00,
-    outstanding: 960.00,
-    collections: 81.9 // percent
-  },
-  quarterly: [
-    { period: "Q1 2026", revenue: 14200.00, collections: 96 },
-    { period: "Q2 2026 (Est.)", revenue: 12450.00, collections: 92.5 }
-  ],
-  monthlyRevenueHistory: [
-    { month: "Jan 2026", amount: 3950 },
-    { month: "Feb 2026", amount: 4100 },
-    { month: "Mar 2026", amount: 4800 },
-    { month: "Apr 2026", amount: 4600 },
-    { month: "May 2026", amount: 4250 },
-    { month: "Jun 2026", amount: 4350 }
-  ],
-  outstandingPayments: [
-    { clientName: "Liam O'Connor", amount: 240.00, dueDate: "2026-07-08", status: "Unpaid" },
-    { clientName: "Chloe Rodriguez", amount: 720.00, dueDate: "2026-06-25", status: "Overdue" }
-  ]
+export const progressData = {
+  percentage: [18, 30, 28, 45, 52, 68, 74, 88],
+  frequency: [3, 5, 4, 7, 9, 11, 12, 15],
+  cumulative: [3, 8, 12, 19, 28, 39, 51, 66],
+  weeks: ['wk1', 'wk2', 'wk3', 'wk4', 'wk5', 'wk6', 'wk7', 'wk8']
 };
+
+export const reports = [
+  { id: 'r1', title: 'Session report #38', date: '14 Jun 2026', by: 'Pak Reza', type: 'PDF', downloadable: true, shared: true },
+  { id: 'r2', title: 'Session report #37', date: '10 Jun 2026', by: 'Pak Reza', type: 'PDF', downloadable: true, shared: true },
+  { id: 'r3', title: 'Monthly progress summary', date: '31 May 2026', by: 'Ibu Fina (BCBA)', type: 'PDF', downloadable: true, shared: true },
+  { id: 'r4', title: 'Quarterly assessment', date: '01 Jun 2026', by: 'Ibu Fina (BCBA)', type: '···', downloadable: false, shared: false, preparing: true }
+];
+
+export const dailyReports = {
+  today: {
+    n: '#39', date: 'Thu 19 Jun 2026 · 15:00–17:00', therapist: 'Pak Reza',
+    chips: [['82%', 'success · 18 trials'], ['3', 'independent mands'], ['4', 'targets worked'], ['1', 'new mastery 🌸']],
+    note: 'Arka stayed regulated through every transition today and used "more" independently three times. We started turn-taking with toy cars — lots of smiles.',
+    photos: [
+      { emoji: '🧱', label: 'Block tower', from: '#6E5CE6', to: '#5A4BD4' },
+      { emoji: '🎨', label: 'Free drawing', from: '#E0567E', to: '#C23C66' },
+      { emoji: '🚗', label: 'Turn-taking', from: '#D98A2B', to: '#B86F18' },
+      { emoji: '🍎', label: 'Snack routine', from: '#2E8B63', to: '#1f6e4c' }
+    ]
+  },
+  '38': {
+    n: '#38', date: 'Sat 14 Jun 2026 · 15:00', therapist: 'Pak Reza',
+    chips: [['76%', 'success · 16 trials'], ['2', 'independent mands'], ['3', 'targets worked']],
+    note: 'Strong eye contact today and 3 independent mands. Tantrum at transition reduced to under a minute.',
+    photos: [
+      { emoji: '🧩', label: 'Matching game', from: '#6E5CE6', to: '#5A4BD4' },
+      { emoji: '📚', label: 'Story time', from: '#E0567E', to: '#C23C66' }
+    ]
+  },
+  '37': {
+    n: '#37', date: 'Tue 10 Jun 2026 · 15:00', therapist: 'Pak Reza',
+    chips: [['71%', 'success · 15 trials'], ['1', 'independent mand'], ['3', 'targets worked']],
+    note: 'Good session focused on receptive labels. Needed a little more prompting on transitions today.',
+    photos: []
+  }
+};
+
+export const credits = {
+  arka: { session: 2, resched: 4 },
+  nadia: { session: 11, resched: 6 }
+};
+
+export const transactions = [
+  { title: 'Session #38 attended', date: '14 Jun 2026', amount: '−1 credit', direction: 'out', child: 'Arka' },
+  { title: 'Reschedule (06→07 Jun)', date: '07 Jun 2026', amount: '−1 reschedule', direction: 'out', child: 'Arka' },
+  { title: 'Top-up confirmed by clinic', date: '10 May 2026', amount: '+20 credits', direction: 'in', child: 'Arka' },
+  { title: 'Session #37 attended', date: '10 Jun 2026', amount: '−1 credit', direction: 'out', child: 'Arka' },
+  { title: 'Session #12 attended', date: '13 Jun 2026', amount: '−1 credit', direction: 'out', child: 'Nadia' }
+];
+
+export const statements = [
+  { id: 'st1', month: 'JUN', title: 'June 2026 statement', detail: 'Credit activity · in progress' },
+  { id: 'st2', month: 'MAY', title: 'May 2026 statement', detail: 'Receipt for 20-credit top-up' },
+  { id: 'st3', month: 'APR', title: 'April 2026 statement', detail: 'Credit activity' }
+];
+
+export const topupPackages = [
+  { id: '8', label: '8 sessions', price: 'Rp 2.400.000', credits: '8 cr' },
+  { id: '20', label: '20 sessions', price: 'Rp 5.500.000 · best value', credits: '20 cr' },
+  { id: 'custom', label: 'Custom amount', price: 'Tell the clinic', credits: '' }
+];
+
+export const notifications = [
+  { id: 'n1', type: 'blue', icon: 'calendar', title: 'Session tomorrow at 15:00', detail: 'With Pak Reza · 19 Jun', unread: true },
+  { id: 'n2', type: 'amber', icon: 'alert', title: 'Your credits are running low', detail: '2 session credits left · top-up soon', unread: true },
+  { id: 'n3', type: 'rose', icon: 'file', title: 'New report shared: Session #38', detail: '14 Jun · tap to view', unread: true },
+  { id: 'n4', type: 'blue', icon: 'check', title: 'Reschedule confirmed', detail: 'Moved to Sat 07 Jun · 10 Jun', unread: false }
+];
